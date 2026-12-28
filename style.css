@@ -1,6 +1,4 @@
 
-/* BASIC SETTINGS */
-
 * {
     box-sizing: border-box;
 }
@@ -22,7 +20,6 @@ img {
 }
 
 
-/* HERO SECTION */
 
 .hero {
     display: flex;
@@ -53,7 +50,6 @@ img {
 
 
 
-/* HEADER */
 
 .hero {
     position: relative;
@@ -95,7 +91,6 @@ header nav a:hover {
 }
 
 
-/* HERO TEXT */
 
 .hero-text {
     margin-top: 100px;
@@ -118,7 +113,6 @@ header nav a:hover {
 }
 
 
-/* BUTTONS */
 
 .button {
     display: inline-block;
@@ -137,7 +131,6 @@ header nav a:hover {
 }
 
 
-/* LAB NEWS */
 
 .news {
     margin-top: 55px;
@@ -153,7 +146,6 @@ header nav a:hover {
 }
 
 
-/* MAIN CONTENT */
 
 .content {
     background-color: white;
@@ -169,7 +161,6 @@ header nav a:hover {
 }
 
 
-/* LAB CARDS */
 
 .lab-cards {
     display: grid;
@@ -253,7 +244,6 @@ header nav a:hover {
 }
 
 
-/* STATISTICS */
 
 .stats {
     position: relative;
@@ -296,7 +286,6 @@ header nav a:hover {
 }
 
 
-/* FEATURED PROJECTS */
 
 #projects {
     margin-top: 75px;
